@@ -1,7 +1,7 @@
 # Styleguide
-* HUE 0 - 255
-* SAT 255
-* VAL 255
+* HUE 0 - 1
+* SAT 1
+* VAL 0, 0.5, 1
 # Charaktere
 ## Protagonist
 * Oktopus
