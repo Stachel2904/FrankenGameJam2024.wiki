@@ -3,9 +3,9 @@
 
 
 Gameplay
-- [ ] Input (Arrows, Space, Interact, Movement)
-- [ ] Charakter (HP + Damage)
-- [ ] Enemy (HP + Damage)
+- [x] Input (Arrows, Space, Interact, Movement)
+- [x] Charakter (HP + Damage)
+- [x] Enemy (HP + Damage)
 - [ ] Rythmleiste
 - [ ] Levelswitching
 - [ ] BGM
@@ -17,6 +17,7 @@ UI
 - [ ] Credits (Buttons: Main Menu)
 - [ ] HUB (Buttons: Main Menu, Progress)
 - [ ] Battle UI (HP-Bar, Controlls, Rythmleiste, Damage, Enemy-HP, Level Progression) 
+AAAAAAAH Seitliche Tabelle die dynamisch erweitert je nachdem wie viele pfeile da rein kommen und bg passt sich auch an
 
 FX
 - [ ] AHHHHHHHHHHHHHHHHHHHHHHH
