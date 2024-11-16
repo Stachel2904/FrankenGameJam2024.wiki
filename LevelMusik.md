@@ -19,6 +19,7 @@
    und wieder auseinanderbrechen. Ergänzt durch Partikel, die sanft durch die Szene fliegen und bei jedem Beat pulsieren.
  - Leuchtende Netzwerke: Eine Szenerie aus elektrischen, leuchtenden Leitungen, die sich wie ein neuronales Netzwerk durch den Hintergrund zieht. Diese 
    Leitungen könnten bei jedem Bass-Schlag aufleuchten und sich wellenförmig bewegen.
-* Generate a retro synthwave beat with strong bassline
-* Compose a bouncy trap beat with crisp hi-hats
-* Produce a melodic dance beat with deep bass drops
+# Mysterious Video-Game
+ - Schwebende Leuchtkristalle: Kristalle, die in der Luft schweben und im Takt der Musik pulsieren oder leicht auf- und abwippen.
+ - Glühwürmchen und magische Lichter: Kleine, leuchtende Kugeln oder Glühwürmchen, die sanft umherfliegen und sich rhythmisch bewegen oder aufleuchten.
+# Classic
