@@ -11,7 +11,9 @@ Gameplay
 - [ ] Input Hold
 - [ ] Levelswitching
 - [ ] BGM
-- [ ] Levelmusic
+- [ ] Hub Music Preview bei hover über Levelbutton
+- [X] Levelmusic
+- [ ] Final Music + 6x Split
 - [ ] Effects (Sound, FX and Animations) -> Trigger
 
 UI
