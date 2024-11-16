@@ -10,3 +10,8 @@
 * Seestern
 * Tintenfisch
 * Schwamm
+* Krebs
+* Plankton
+* Wal
+* Igelfisch
+* Hummer
