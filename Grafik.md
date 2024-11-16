@@ -6,12 +6,12 @@
 ## Protagonist
 * Oktopus
 ## Gegner
-* Eichhörnchen
-* Seestern
-* Tintenfisch
-* Schwamm
-* Krebs
-* Plankton
-* Wal
-* Igelfisch
-* Hummer
+* [ ] Eichhörnchen
+* [ ] Seestern
+* [ ] Tintenfisch
+* [ ] Schwamm
+* [ ] Krebs
+* [ ] Plankton
+* [ ] Wal
+* [ ] Igelfisch
+* [ ] Hummer
