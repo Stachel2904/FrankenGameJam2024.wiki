@@ -7,7 +7,7 @@ Gameplay
 - [x] Charakter (HP + Damage)
 - [x] Enemy (HP + Damage)
 - [x] Notes
-- [ ] Rythmleiste
+- [x] Rythmleiste
 - [ ] Input Hold
 - [ ] Levelswitching
 - [ ] BGM
