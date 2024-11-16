@@ -6,6 +6,7 @@ Gameplay
 - [x] Input (Arrows, Space, Interact, Movement)
 - [x] Charakter (HP + Damage)
 - [x] Enemy (HP + Damage)
+- [x] Notes
 - [ ] Rythmleiste
 - [ ] Input Hold
 - [ ] Levelswitching
