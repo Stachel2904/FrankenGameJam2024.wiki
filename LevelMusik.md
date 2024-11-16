@@ -23,3 +23,11 @@
  - Schwebende Leuchtkristalle: Kristalle, die in der Luft schweben und im Takt der Musik pulsieren oder leicht auf- und abwippen.
  - Glühwürmchen und magische Lichter: Kleine, leuchtende Kugeln oder Glühwürmchen, die sanft umherfliegen und sich rhythmisch bewegen oder aufleuchten.
 # Classic
+ - Schwebende Noten und Musikpartituren: Musiknoten oder Seiten einer Partitur könnten in der Luft schweben und sich im Takt der Musik bewegen. Die Noten 
+   könnten sich langsam hin und her wiegen oder im Kreis rotieren, als ob sie von unsichtbaren Händen gespielt werden.
+ - Klassische Instrumente: Ein Hintergrund könnte Instrumente wie Geigen, Celli oder Klaviere darstellen, bei denen die Saiten oder Tasten im Takt der 
+   Musik vibrieren oder sich bewegen. Die Klaviertasten könnten beispielsweise bei jedem Schlag leicht hochspringen.
+ - Lichterscheinungen und Kronleuchter: In einem prächtigen Raum könnten Kronleuchter oder elegante Lampen im Takt der Musik schwingen oder in sanften 
+   Wellen pulsieren. Das Licht könnte mit der Musik rhythmisch auf- und abflackern.
+ - Sich öffnende und schließende Vorhänge: Im Hintergrund könnten schwere, opulente Vorhänge im Rhythmus der Musik leicht wehen oder sich öffnen und 
+   schließen, als ob der Raum auf den nächsten Musikabschnitt wartet.
