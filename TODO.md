@@ -18,7 +18,7 @@ UI
 - [ ] Credits (Buttons: Main Menu)
 - [ ] HUB (Buttons: Main Menu, Progress)
 - [ ] Battle UI (HP-Bar, Controlls, Rythmleiste, Damage, Enemy-HP, Level Progression) 
-AAAAAAAH Seitliche Tabelle die dynamisch erweitert je nachdem wie viele pfeile da rein kommen und bg passt sich auch an
+- [x] AAAAAAAH Seitliche Tabelle die dynamisch erweitert je nachdem wie viele pfeile da rein kommen und bg passt sich auch an
 
 FX
 - [ ] AHHHHHHHHHHHHHHHHHHHHHHH
