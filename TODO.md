@@ -9,14 +9,14 @@ Gameplay
 - [x] Notes
 - [x] Rythmleiste
 (- [ ] Input Hold)
-- [ ] Levelswitching
+- [x] Levelswitching
 - [x] BGM
 - [x] Hub Music Preview bei hover über Levelbutton
 - [X] Levelmusic
 - [x] Final Music + 6x Split
 - [x] Effects (Sound, FX and Animations) -> Trigger
 - [x] bpm von level + berechnung
-- [ ] Texturen, HIntergrunde mit Devin
+- [x] Texturen, HIntergrunde mit Devin
 - [x] 3 lieder und 3 stages implementieren
 
 UI
