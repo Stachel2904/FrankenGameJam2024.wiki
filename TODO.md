@@ -8,16 +8,16 @@ Gameplay
 - [x] Enemy (HP + Damage)
 - [x] Notes
 - [x] Rythmleiste
-- [ ] Input Hold
+(- [ ] Input Hold)
 - [ ] Levelswitching
-- [ ] BGM
+- [x] BGM
 - [ ] Hub Music Preview bei hover über Levelbutton
 - [X] Levelmusic
 - [ ] Final Music + 6x Split
 - [ ] Effects (Sound, FX and Animations) -> Trigger
-- [ ] bpm von level + berechnung
+- [x] bpm von level + berechnung
 - [ ] Texturen, HIntergrunde mit Devin
-- [ ] 3 lieder und 3 stages implementieren
+- [x] 3 lieder und 3 stages implementieren
 
 UI
 - [ ] Main Menu (Buttons: Start, End, Credits)
