@@ -8,7 +8,7 @@ Gameplay
 - [x] Enemy (HP + Damage)
 - [x] Notes
 - [x] Rythmleiste
-(- [ ] Input Hold)
+- [ ] Input Hold
 - [x] Levelswitching
 - [x] BGM
 - [x] Hub Music Preview bei hover über Levelbutton
